@@ -2,6 +2,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_skinova_/Appoinment/Appoinment.dart';
 import 'package:flutter_skinova_/Login/login.dart';
+import 'package:flutter_skinova_/Results/splash%20screen/splash_screen.dart';
+import 'package:flutter_skinova_/welcome%20screen/welcome_screen.dart';
 
 
 void main() {
@@ -27,7 +29,7 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
       ),
 
-      home: const Login (),
+      home: SplashScreen(),
     );
   }
 }
